@@ -1,0 +1,24 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "hoc nodejs",
+  "homepage": "https://github.com/teamcho123-lgtm/learning_nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/teamcho123-lgtm/learning_nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/teamcho123-lgtm/learning_nodejs.git"
+  },
+  "license": "ISC",
+  "author": "Ken",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  }
+}
