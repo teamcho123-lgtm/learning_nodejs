@@ -7,6 +7,7 @@ const configViewEngine = require('./config/viewEngine')
 const app = express()
 const port = Number(process.env.PORT) || 8888;
 const hostname = process.env.HOST_NAME;
+const connection = require('./config/database');
 
 console.log(`Hello ${process.env.PORT}`)
 
@@ -16,7 +17,12 @@ configViewEngine(app)
 //khai bao route
 app.use('/', webRoutes)
 
-
+connection.query(
+    'SELECT * FROM `Users`',
+    function (err, results, fields) {
+        console.log(results)
+    }
+)
 
 app.listen(port, hostname, (error) => {
     if (error) {
