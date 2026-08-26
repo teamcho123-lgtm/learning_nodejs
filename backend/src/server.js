@@ -17,12 +17,12 @@ configViewEngine(app)
 //khai bao route
 app.use('/', webRoutes)
 
-connection.query(
-    'SELECT * FROM `Users`',
-    function (err, results, fields) {
-        console.log(results)
-    }
-)
+// connection.query(
+//     'SELECT * FROM `Users`',
+//     function (err, results, fields) {
+//         console.log(results)
+//     }
+// )
 
 app.listen(port, hostname, (error) => {
     if (error) {

@@ -1,5 +1,7 @@
+const connection = require('../config/database');
+
 const getHomePage = (req, res) => {
-    res.send('hello world')
+    return res.render('home.ejs')
 }
 
 const getABC = (req, res) => {
