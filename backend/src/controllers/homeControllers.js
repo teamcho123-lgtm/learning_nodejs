@@ -12,8 +12,14 @@ const getTest = (req, res) => {
     res.render('sample.ejs')
 }
 
+const getCreateUser = (req, res) => {
+    console.log(req.body)
+    res.send('creat new users')
+}
+
 module.exports = {
     getHomePage,
     getABC,
-    getTest
+    getTest,
+    getCreateUser
 }

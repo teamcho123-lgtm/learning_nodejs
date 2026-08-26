@@ -11,6 +11,10 @@ const connection = require('./config/database');
 
 console.log(`Hello ${process.env.PORT}`)
 
+//config req.body
+app.use(express.json())
+app.use(express.urlencoded({ extended: true }))
+
 //cònfig static file
 configViewEngine(app)
 
